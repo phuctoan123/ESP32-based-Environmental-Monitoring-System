@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="temp_line">#FFEF6C00</color>
+    <color name="humidity_line">#FF1976D2</color>
+    <color name="chart_axis">#FF6B6B6B</color>
+
+    <color name="alarm_bg">#FFFFE5E5</color>
+    <color name="alarm_fg">#FFB00020</color>
+    <color name="ok_bg">#FFE8F5E9</color>
+    <color name="ok_fg">#FF1B5E20</color>
+</resources>

@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">esp32-monitoring</string>
+    <string name="app_title_dashboard">IoT Environment Monitor</string>
+
+    <string name="label_temperature">Temperature</string>
+    <string name="label_humidity">Humidity</string>
+    <string name="label_delta">Temperature Change</string>
+    <string name="label_alarm">Alarm Status</string>
+    <string name="label_light">Environment</string>
+    <string name="label_device">ESP32</string>
+    <string name="label_forecast_temp">Forecast Temp (+1m)</string>
+    <string name="label_forecast_humidity">Forecast Humidity (+1m)</string>
+
+    <string name="title_chart">Real-time graph</string>
+    <string name="title_map">Map</string>
+    <string name="series_temperature">Temperature (°C)</string>
+    <string name="series_humidity">Humidity (%)</string>
+
+    <string name="alarm_on">ALARM</string>
+    <string name="alarm_off">Normal</string>
+
+    <string name="alarm_title">Temperature Spike Detected</string>
+    <string name="alarm_subtitle">Buzzer is ON</string>
+    <string name="ok_title">All Clear</string>
+    <string name="ok_subtitle">Buzzer is OFF</string>
+
+    <string name="action_export_xlsx">Export to Excel</string>
+    <string name="export_in_progress">Exporting…</string>
+    <string name="export_done">Exported</string>
+
+    <string name="light_bright">Bright</string>
+    <string name="light_dark">Dark</string>
+
+    <string name="action_set_device_ip">Set ESP32 IP</string>
+    <string name="title_set_device_ip">ESP32 Connection</string>
+    <string name="hint_device_ip">Device IP (e.g. 192.168.1.9)</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="notif_alarm_title">🔥 Fire Alert</string>
+    <string name="notif_alarm_text">Possible fire detected (buzzer ON).</string>
+</resources>
